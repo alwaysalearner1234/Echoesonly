@@ -2,11 +2,16 @@
 
 A dark-facility sonar stealth game set in a pitch-black underground lab. Navigate exclusively by sound ripples, collect Data Cores, evade sound-sensitive **Listeners**, and reach the unlocked Exit Beacon across three escalating sectors.
 
+**Live Demo:** [https://echoesonly-henna.vercel.app/](https://echoesonly-henna.vercel.app/)  
+**Demo Video:** [Watch on YouTube](https://youtu.be/a8tgsCYHKFk)
+
 ## Demo Video
 
-![Echoes Only Gameplay Demo](docs/demo.gif)
+[![Echoes Only Gameplay Demo](docs/demo.gif)](https://youtu.be/a8tgsCYHKFk)
 
-**[Watch the full 1280×720 MP4 Demo with stereo sonar audio (`docs/demo.mp4`)](docs/demo.mp4)**
+- **[Watch the Demo Video on YouTube](https://youtu.be/a8tgsCYHKFk)**
+- **[Play the Live App on Vercel](https://echoesonly-henna.vercel.app/)**
+- [Local MP4 Demo with stereo sonar audio (`docs/demo.mp4`)](docs/demo.mp4)
 
 ## Screenshots
 
