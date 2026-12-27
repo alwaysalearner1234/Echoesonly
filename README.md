@@ -2,6 +2,20 @@
 
 A dark-facility sonar stealth game set in a pitch-black underground lab. Navigate exclusively by sound ripples, collect Data Cores, evade sound-sensitive **Listeners**, and reach the unlocked Exit Beacon across three escalating sectors.
 
+## Demo Video
+
+![Echoes Only Gameplay Demo](docs/demo.gif)
+
+**[Watch the full 1280×720 MP4 Demo with stereo sonar audio (`docs/demo.mp4`)](docs/demo.mp4)**
+
+## Screenshots
+
+| Title Screen | Sonar Pulse & Listener Alert |
+| --- | --- |
+| ![Echoes Only Title Screen](docs/screenshots/title-screen.png) | ![Sonar Pulse in Sector 1 Intake Wing](docs/screenshots/sonar-pulse.png) |
+| **Decoy Lure & Sneak Mode** | **Audio-First Accessibility Mode** |
+| ![Decoy Pebble Lure in Sector 2 Research Vault](docs/screenshots/decoy-lure.png) | ![Audio-First Mode in Sector 3 Blackout Core](docs/screenshots/audio-first.png) |
+
 ## Features
 
 - **Pitch-Black Sonar Map:** Built with an interactive CSS Grid and SVG ripple overlay (no HTML5 `<canvas>` game loop or backend database). Walls, pillars, Data Cores, the Exit Beacon, and Listeners stay hidden in darkness until illuminated by a sound wave, then smoothly fade back to black.
@@ -35,6 +49,14 @@ A dark-facility sonar stealth game set in a pitch-black underground lab. Navigat
 ## Project Structure
 
 ```text
+├── docs/
+│   ├── demo.mp4                 # 1280×720 H.264 gameplay demo with procedural stereo audio
+│   ├── demo.gif                 # Optimized looping README preview GIF
+│   └── screenshots/
+│       ├── title-screen.png     # Start overlay, visual legend, and sector selector
+│       ├── sonar-pulse.png      # Sector 1 active sonar wave revealing walls, Core, and Listener
+│       ├── decoy-lure.png       # Sector 2 decoy pebble throw arc while sneaking silently
+│       └── audio-first.png      # Sector 3 Audio-First Mode with compass bearing arc
 ├── index.html                   # App metadata and Google Fonts (Urbanist, JetBrains Mono)
 ├── src/
 │   ├── App.tsx                  # Game state machine, input handlers, ripple propagation, AI tick loop
