@@ -1,0 +1,6 @@
+{
+  "name": "Echoes Only",
+  "description": "A dark-facility sonar stealth explorer set in a pitch-black underground lab. Navigate by sound ripples, evade sound-sensitive Listeners, collect Data Cores, and escape.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
