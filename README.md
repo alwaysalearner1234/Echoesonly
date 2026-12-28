@@ -9,7 +9,7 @@ A dark-facility sonar stealth game set in a pitch-black underground lab. Navigat
 
 [![Echoes Only Gameplay Demo](docs/demo.gif)](https://youtu.be/a8tgsCYHKFk)
 
-- **[Watch the Demo Video on YouTube](https://youtu.be/a8tgsCYHKFk)**
+- **[Watch the Demo Video on YouTube](https://youtu.be/wZS932tllNE?si=J96VWd31rdS6yGZn)**
 - **[Play the Live App on Vercel](https://echoesonly-henna.vercel.app/)**
 - [Local MP4 Demo with stereo sonar audio (`docs/demo.mp4`)](docs/demo.mp4)
 
